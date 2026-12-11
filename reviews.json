@@ -1,16 +1,27 @@
 {
-  "generated_at": "2026-12-10T22:54:56.732526Z",
+  "generated_at": "2026-12-11T23:39:05.081626Z",
   "source": "Google Maps",
   "rating": 5,
-  "count": 51,
+  "count": 52,
   "places": [
     {
       "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
       "name": "CERRAJERÍA MERAFEX, S.L.",
-      "url": "https://www.google.com/maps/place/CERRAJER%C3%8DA+MERAFEX,+S.L./@41.3850207,2.1635211,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a342f65a4a21:0x87f684e6873ef6fc!8m2!3d41.3850207!4d2.1635211!16s%2Fg%2F11zgm5_277?entry=ttu&g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D"
+      "url": "https://www.google.com/maps/place/CERRAJER%C3%8DA+MERAFEX,+S.L./@41.3850207,2.1635211,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a342f65a4a21:0x87f684e6873ef6fc!8m2!3d41.3850207!4d2.1635211!16s%2Fg%2F11zgm5_277?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
     }
   ],
   "reviews": [
+    {
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
+      "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+      "company": "Cerrajería Merafex, S.L.",
+      "author": "Daniella Ramoran",
+      "rating": 5,
+      "text": "Se nos rompió la cerradura y con la compañía fue facilísimo gestionarlo. El cerrajero llegó puntual, fue muy amable y respetuoso, y lo dejó arreglado en un momento!!",
+      "review_date": "2026-12-11T13:38:58+00:00",
+      "relative_date": "10 hours ago",
+      "likes": 0
+    },
     {
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTlZFOU9kVlpyUkZKVk4yOUtOMGgxYURCUFRIYxAB",
       "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
