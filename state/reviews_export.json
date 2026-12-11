@@ -1,6 +1,38 @@
 {
   "0x12a4a342f65a4a21:0x87f684e6873ef6fc": [
     {
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
+      "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+      "author": "Daniella Ramoran",
+      "rating": 5.0,
+      "review_text": {
+        "en": "Se nos rompió la cerradura y con la compañía fue facilísimo gestionarlo. El cerrajero llegó puntual, fue muy amable y respetuoso, y lo dejó arreglado en un momento!!"
+      },
+      "review_date": "2026-12-11T13:38:58+00:00",
+      "raw_date": "10 hours ago",
+      "likes": 0,
+      "user_images": [],
+      "s3_images": null,
+      "profile_url": "https://www.google.com/maps/contrib/101027640640640706959/reviews?hl=en",
+      "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjUL1g9-wBmy8LgABgIrAfmjDavBIIl7Ba58iBKSmSTROM5sKFI=w36-h36-p-rp-mo-br100",
+      "s3_profile_picture": null,
+      "owner_responses": {},
+      "created_date": "2026-12-11T23:38:58.334371+00:00",
+      "last_modified": "2026-12-11T23:38:58.334371+00:00",
+      "last_seen_session": 53,
+      "last_changed_session": 53,
+      "is_deleted": 0,
+      "content_hash": "64b7e42246ce9e0340d460a55c7fc4fe49109561bb8686c2342903719c70e322",
+      "engagement_hash": "3d3bc3d06f185da393e78bc15e715efd29d420d0d7f06c873ef812cfaee116b4",
+      "row_version": 1,
+      "sub_ratings": {},
+      "_review_text_raw": {
+        "en": "Se nos rompió la cerradura y con la compañía fue facilísimo gestionarlo. El cerrajero llegó puntual, fue muy amable y respetuoso, y lo dejó arreglado en un momento!!"
+      },
+      "_user_images_raw": [],
+      "_owner_responses_raw": {}
+    },
+    {
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTlZFOU9kVlpyUkZKVk4yOUtOMGgxYURCUFRIYxAB",
       "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
       "author": "Maria Teresa López de Alda Moré",

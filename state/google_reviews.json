@@ -1,5 +1,25 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
+    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+    "author": "Daniella Ramoran",
+    "rating": 5.0,
+    "description": {
+      "en": "Se nos rompió la cerradura y con la compañía fue facilísimo gestionarlo. El cerrajero llegó puntual, fue muy amable y respetuoso, y lo dejó arreglado en un momento!!"
+    },
+    "likes": 0,
+    "user_images": [],
+    "author_profile_url": "https://www.google.com/maps/contrib/101027640640640706959/reviews?hl=en",
+    "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjUL1g9-wBmy8LgABgIrAfmjDavBIIl7Ba58iBKSmSTROM5sKFI=w36-h36-p-rp-mo-br100",
+    "owner_responses": {},
+    "sub_ratings": {},
+    "created_date": "2026-12-11T23:38:58.334371+00:00",
+    "review_date": "2026-12-11T13:38:58+00:00",
+    "last_modified_date": "2026-12-11T23:38:58.334371+00:00",
+    "company": "Cerrajería Merafex, S.L.",
+    "source": "Google Maps"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTlZFOU9kVlpyUkZKVk4yOUtOMGgxYURCUFRIYxAB",
     "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
     "author": "Maria Teresa López de Alda Moré",
