@@ -1,5 +1,16 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pRNU1ERlFMWGh6WkZZMlZYVjFjMFpsTmtaMFpsRRAB",
+    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+    "company": "Cerrajería Merafex, S.L.",
+    "author": "Ivan Sanchez Serrano",
+    "rating": 5,
+    "text": "Personal cualificado y buen precio. Rápida respuesta,me cambiaron la cerradura y hemos quedado satisfechos.",
+    "review_date": "2026-08-22T16:57:24+00:00",
+    "relative_date": "Hace 2 meses",
+    "likes": 0
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tSSFdHeHdaazkyVlY5eVoydElUR05zUm1aak1FRRAB",
     "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
     "company": "Cerrajería Merafex, S.L.",
@@ -259,17 +270,6 @@
     "author": "Dani",
     "rating": 5,
     "text": "La verdad es que muy contento con el servicio. Llame porque me había quedado fuera de casa y llegaron rápido y fueron muy amables en todo momento",
-    "review_date": "2026-07-23T16:49:59+00:00",
-    "relative_date": "Hace 3 meses",
-    "likes": 0
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xob1NtcHdTa3BVZDE5WWQyODBOVkEwZERkblMwRRAB",
-    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
-    "company": "Cerrajería Merafex, S.L.",
-    "author": "MARIA GAONA ORTEGA",
-    "rating": 5,
-    "text": "Excelente servicio. Rápidos, profesionales y muy amables. Resolvieron el problema enseguida y a un precio justo. ¡Totalmente recomendados!",
     "review_date": "2026-07-23T16:49:59+00:00",
     "relative_date": "Hace 3 meses",
     "likes": 0
