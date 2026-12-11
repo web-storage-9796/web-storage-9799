@@ -1,5 +1,16 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
+    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+    "company": "Cerrajería Merafex, S.L.",
+    "author": "Daniella Ramoran",
+    "rating": 5,
+    "text": "Se nos rompió la cerradura y con la compañía fue facilísimo gestionarlo. El cerrajero llegó puntual, fue muy amable y respetuoso, y lo dejó arreglado en un momento!!",
+    "review_date": "2026-12-11T13:38:58+00:00",
+    "relative_date": "10 hours ago",
+    "likes": 0
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWTlZFOU9kVlpyUkZKVk4yOUtOMGgxYURCUFRIYxAB",
     "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
     "company": "Cerrajería Merafex, S.L.",
@@ -259,17 +270,6 @@
     "author": "Javier Padilla",
     "rating": 5,
     "text": "Me cambiaron la cerradura y son excelentes con el trato y muy buenos trabajadores no les doy 5 estrellas sino10",
-    "review_date": "2026-08-22T16:57:24+00:00",
-    "relative_date": "Hace 2 meses",
-    "likes": 0
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pRNU1ERlFMWGh6WkZZMlZYVjFjMFpsTmtaMFpsRRAB",
-    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
-    "company": "Cerrajería Merafex, S.L.",
-    "author": "Ivan Sanchez Serrano",
-    "rating": 5,
-    "text": "Personal cualificado y buen precio. Rápida respuesta,me cambiaron la cerradura y hemos quedado satisfechos.",
     "review_date": "2026-08-22T16:57:24+00:00",
     "relative_date": "Hace 2 meses",
     "likes": 0
