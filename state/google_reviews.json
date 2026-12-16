@@ -1,5 +1,25 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BNVEyeG9kblV4ZUY5aldsbDJOV2d0VGtZemQyYxAB",
+    "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+    "author": "Marita Martínez",
+    "rating": 5.0,
+    "description": {
+      "en": "Ha sido un servicio excelente!!!      Me han solucionado una urgencia, con mucha rapidez.  Antes de 1 hora de mi llamada, ya estaban los operarios en casa.   Los operarios  han sido excelentes ."
+    },
+    "likes": 0,
+    "user_images": [],
+    "author_profile_url": "https://www.google.com/maps/contrib/109921432962674224319/reviews?hl=en",
+    "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJYeeXVEO4PG2Iiy9Vjtedsfh03GXfq4MopMNeyXm5mW2znZg=w36-h36-p-rp-mo-br100",
+    "owner_responses": {},
+    "sub_ratings": {},
+    "created_date": "2026-12-16T17:19:35.720614+00:00",
+    "review_date": "2026-12-16T11:19:35+00:00",
+    "last_modified_date": "2026-12-16T17:19:35.720614+00:00",
+    "company": "Cerrajería Merafex, S.L.",
+    "source": "Google Maps"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
     "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
     "author": "Daniella Ramoran",

@@ -1,6 +1,38 @@
 {
   "0x12a4a342f65a4a21:0x87f684e6873ef6fc": [
     {
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25BNVEyeG9kblV4ZUY5aldsbDJOV2d0VGtZemQyYxAB",
+      "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
+      "author": "Marita Martínez",
+      "rating": 5.0,
+      "review_text": {
+        "en": "Ha sido un servicio excelente!!!      Me han solucionado una urgencia, con mucha rapidez.  Antes de 1 hora de mi llamada, ya estaban los operarios en casa.   Los operarios  han sido excelentes ."
+      },
+      "review_date": "2026-12-16T11:19:35+00:00",
+      "raw_date": "6 hours ago",
+      "likes": 0,
+      "user_images": [],
+      "s3_images": null,
+      "profile_url": "https://www.google.com/maps/contrib/109921432962674224319/reviews?hl=en",
+      "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJYeeXVEO4PG2Iiy9Vjtedsfh03GXfq4MopMNeyXm5mW2znZg=w36-h36-p-rp-mo-br100",
+      "s3_profile_picture": null,
+      "owner_responses": {},
+      "created_date": "2026-12-16T17:19:35.720614+00:00",
+      "last_modified": "2026-12-16T17:19:35.720614+00:00",
+      "last_seen_session": 58,
+      "last_changed_session": 58,
+      "is_deleted": 0,
+      "content_hash": "88e5e4b2d5eb17d13c7905c66566e10229f0d648f418b7320a9f5786346877d7",
+      "engagement_hash": "3d3bc3d06f185da393e78bc15e715efd29d420d0d7f06c873ef812cfaee116b4",
+      "row_version": 1,
+      "sub_ratings": {},
+      "_review_text_raw": {
+        "en": "Ha sido un servicio excelente!!!      Me han solucionado una urgencia, con mucha rapidez.  Antes de 1 hora de mi llamada, ya estaban los operarios en casa.   Los operarios  han sido excelentes ."
+      },
+      "_user_images_raw": [],
+      "_owner_responses_raw": {}
+    },
+    {
       "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pCMFdsUm5PV3hMVG10YU5tMVNlRkZzVTNoWWVYYxAB",
       "place_id": "0x12a4a342f65a4a21:0x87f684e6873ef6fc",
       "author": "Daniella Ramoran",
